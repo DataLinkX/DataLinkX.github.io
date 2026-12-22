@@ -2,7 +2,6 @@ Current and past members of the DataLinkX group. We gratefully acknowledge every
 
 ## Current Members
 - **Jingcheng He** — Ph.D. in Statistics · 2021 – present
-- **Xiaoyue Hu** — Ph.D. in Statistics · 2021 – present
 - **Yuzhou Li** — Ph.D. in Statistics · 2022 – present
 - **Baining Shen** — Ph.D. in Statistics · 2023 – present
 - **Qiuyue Jiang** — Master in Data Science · 2023.9 – present
@@ -13,6 +12,7 @@ Current and past members of the DataLinkX group. We gratefully acknowledge every
 - **Jiaxuan Qiao** — Statistics · 2022.9 – 2023.9
 
 #### Graduates
+- **Xiaoyue Hu** — Ph.D. in Statistics · 2021 – 2026.12，Current Position: PostDoc. at WestLake University with [Jian Yang](https://yanglab.westlake.edu.cn/).
 - **Yuyang Wang** — M.S. in Data Science · 2023.9 – 2026.6
 - **Yuhao Ma** — M.S. in Statistics, ZJSU · 2024.3 – 2025.10
 - **He Li** — M.S. in Data Science · 2020.9 – 2023.9
